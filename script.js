@@ -124,7 +124,7 @@ function floatingParticles() {
 
 // ===============================
 // WORD HOVER EFFECT
-// ===============================
+// ===========================
 
 function hoverEffects() {
 
